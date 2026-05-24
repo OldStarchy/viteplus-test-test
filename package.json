@@ -16,6 +16,7 @@
     "typescript": "~6.0.2",
     "vite": "catalog:",
     "vite-plus": "catalog:",
+    "vitest": "catalog:",
     "vitest-browser-react": "^2.2.0"
   },
   "packageManager": "pnpm@11.2.2"
